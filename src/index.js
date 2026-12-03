@@ -82,7 +82,7 @@ export function obfuscate(source, options = {}) {
     canaryParts,
   });
 
- fre const out = buildBootstrap(shield, rng, { canaryParts });
+  const out = buildBootstrap(shield, rng, { canaryParts });
   stats.outputBytes = Buffer.byteLength(out, "utf8");
   return { code: out, stats };
 }
