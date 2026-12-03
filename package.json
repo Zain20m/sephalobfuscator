@@ -1,0 +1,18 @@
+{
+  "name": "sephal-obf",
+  "version": "5.1.0",
+  "description": "SEPHAL multi-stage Luau obfuscator — LCG interleave, bytecode VM, multi-codec stack",
+  "type": "module",
+  "bin": {
+    "sephal-obf": "./bin/sephal-obf.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "obf": "node bin/sephal-obf.js",
+    "example": "node bin/sephal-obf.js examples/hello.lua -o examples/hello.obf.lua",
+    "test": "node test-roundtrip.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

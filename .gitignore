@@ -1,0 +1,5 @@
+node_modules/
+*.obf.lua
+examples/*.obf.lua
+*.bak
+.DS_Store
